@@ -1,0 +1,15 @@
+{
+  "entryPoints": ["src/index.ts"],
+  "out": "docs",
+  "name": "@stellar/paylink-sdk",
+  "readme": "README.md",
+  "includeVersion": true,
+  "excludePrivate": true,
+  "excludeProtected": false,
+  "excludeInternal": true,
+  "categorizeByGroup": true,
+  "navigationLinks": {
+    "GitHub": "https://github.com/your-org/stellar-paylink-sdk",
+    "SEP-0007 Spec": "https://github.com/stellar/stellar-protocol/blob/master/ecosystem/sep-0007.md"
+  }
+}
